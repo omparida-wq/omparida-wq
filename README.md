@@ -15,6 +15,11 @@ I'm Om, a student at Zenith School of AI. I enjoy exploring how software can tur
 | **[ShakeShelf](https://github.com/omparida-wq/ShakeShelf)** · Swift, SwiftUI | A floating macOS file shelf for collecting, organizing and acting on files without breaking your workflow. Includes drag-and-drop collections, batch actions and image/OCR tools. |
 | **[Hourly Check-In](https://github.com/omparida-wq/Hourly-Check-In)** · Swift, SwiftUI | A native macOS companion for intentional work: periodic check-ins, focus timers, habit tracking and Obsidian integration. |
 
+| [ShakeShelf](https://github.com/omparida-wq/ShakeShelf) | [Hourly Check-In](https://github.com/omparida-wq/Hourly-Check-In) |
+| :---: | :---: |
+| [<img src="./shakeshelf.png" alt="ShakeShelf preview" width="340">](https://github.com/omparida-wq/ShakeShelf) | [<img src="./hourly-check-in.png" alt="Hourly Check-In preview" width="340">](https://github.com/omparida-wq/Hourly-Check-In) |
+
+
 ### 03 / WHAT I'M EXPLORING
 
 **Applied AI** / agentic workflows, model-powered tools and thoughtful human–AI interaction.
