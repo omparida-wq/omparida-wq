@@ -1,4 +1,4 @@
-![Om Parida — Building AI and macOS products](./banner.svg)
+![Om Parida — Building AI and macOS products](./profile-banner.png)
 
 *Applied AI / Native macOS / Product design*
 
